@@ -4,7 +4,9 @@ This repository contains a research paper comparing cloud storage and local stor
 
 ## Paper
 
-- `Cloud-vs-Local-Backup-Research-Paper.pdf`
+The final research paper is included as a PDF:
+
+- `Cloud vs Local Backup Research Paper (submission).pdf`
 
 ## Notes
 
